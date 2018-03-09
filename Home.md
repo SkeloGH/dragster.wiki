@@ -19,25 +19,26 @@ It will run the app on port 3000, then you just go to `http://127.0.0.1:3000` an
 
 Note that you need to shift down for neutral & reverse.
 
-## Implementation so far
+## Progress
 
-- Racing stage: basic elements rendering and gearboxed movement, you actually need to shift up to get the car into 1st gear, so no race, yet.
+Git Board to follow the activities and progress: https://github.com/SkeloGH/dragster/projects/1
 
-## Follow up progress
+- Racing stage: 
+  + basic elements rendering: stage & cars
+  + gearbox, you actually need to shift up to get the car into 1st to 6th gear
 
-Board to organize the activities and progress: https://github.com/SkeloGH/dragster/projects/1
-
-## Collab conventions
+## Collaboration
 
 ### Branches
 
 - `branch` names should be prefixed by `issue_` and the issue number, e.g.: `issue_3`.
-- per the above, no PR if no issue exists.
+- Per the above, no PR if no issue exists.
+- Branches are deleted after merging to master. But you can keep your local branch in case you need to fix anything directly related.
 
 ### Commits
 
 - `commit` messages start with a verb: `added`, `removed`, `changed`, `fixed`, `merged`, `solved`, `improved`.
-- multiline commits are allowed, so long as they follow the above convention, bulleted.
+- Multiline commits are allowed, so long as they follow the above convention, bulleted.
 
 ### Releases
 
@@ -45,6 +46,15 @@ Board to organize the activities and progress: https://github.com/SkeloGH/dragst
 - Be sure that this branch in GitHub is always in a deployable state and any tests have passed before you push.
 - Every push to master will deploy a new version of this app. Deploys happen automatically.
 
-### Wiki entries
+### Technology stack
 
-- TBD
+- Server: NodeJS & express ^4.15.2
+- Game engine: Phaser ^2.7.5
+- Transpiler: Babel ^6.26.0
+- Bundler: Webpack ^4.1.1
+- Continuous integration: CircleCI bound to Git hooks
+- Production env: Heroku
+
+### Feedback
+
+Yes, please! any of it, the more detailed, the better!
