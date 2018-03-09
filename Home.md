@@ -9,7 +9,7 @@ A drag racing game based on phaser.js, running on node.
 - Transpiler: Babel ^6.26.0
 - Bundler: Webpack ^4.1.1
 - Continuous integration: CircleCI bound to Git hooks
-- Production env: Heroku
+- Production env: Heroku, deployment is bound to `CircleCI` successful build completion.
 
 ## How to install/run the app:
 
