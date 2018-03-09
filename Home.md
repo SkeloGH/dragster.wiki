@@ -2,6 +2,14 @@
 
 A drag racing game based on phaser.js, running on node.
 
+## Index
+
+- [Tech stack](https://github.com/SkeloGH/dragster/wiki#technology-stack)
+- [Local setup](https://github.com/SkeloGH/dragster/wiki#how-to-installrun-the-app)
+- [Game controls](https://github.com/SkeloGH/dragster/wiki#controls)
+- [Development Progress](https://github.com/SkeloGH/dragster/wiki#progress)
+- [Conventions used](https://github.com/SkeloGH/dragster/wiki#collaboration)
+
 ### Technology stack
 
 - Server: NodeJS & express ^4.15.2
