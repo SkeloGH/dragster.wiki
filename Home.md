@@ -2,6 +2,15 @@
 
 A drag racing game based on phaser.js, running on node.
 
+### Technology stack
+
+- Server: NodeJS & express ^4.15.2
+- Game engine: Phaser ^2.7.5
+- Transpiler: Babel ^6.26.0
+- Bundler: Webpack ^4.1.1
+- Continuous integration: CircleCI bound to Git hooks
+- Production env: Heroku
+
 ## How to install/run the app:
 
 1. Clone the project.
@@ -45,15 +54,6 @@ Git Board to follow the activities and progress: https://github.com/SkeloGH/drag
 - Production environment is setup on Heroku.
 - Be sure that this branch in GitHub is always in a deployable state and any tests have passed before you push.
 - Every push to master will deploy a new version of this app. Deploys happen automatically.
-
-### Technology stack
-
-- Server: NodeJS & express ^4.15.2
-- Game engine: Phaser ^2.7.5
-- Transpiler: Babel ^6.26.0
-- Bundler: Webpack ^4.1.1
-- Continuous integration: CircleCI bound to Git hooks
-- Production env: Heroku
 
 ### Feedback
 
