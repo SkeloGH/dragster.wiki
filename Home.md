@@ -39,6 +39,12 @@ Board to organize the activities and progress: https://github.com/SkeloGH/dragst
 - `commit` messages start with a verb: `added`, `removed`, `changed`, `fixed`, `merged`, `solved`, `improved`.
 - multiline commits are allowed, so long as they follow the above convention, bulleted.
 
+### Releases
+
+- Production environment is setup on Heroku.
+- Be sure that this branch in GitHub is always in a deployable state and any tests have passed before you push.
+- Every push to master will deploy a new version of this app. Deploys happen automatically.
+
 ### Wiki entries
 
 - TBD
